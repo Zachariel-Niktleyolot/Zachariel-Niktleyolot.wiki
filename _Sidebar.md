@@ -1,0 +1,7 @@
+![estufa](https://user-images.githubusercontent.com/112666559/188299448-aa9850b3-533c-40ef-83b7-b4bd71c6b9a4.jpg)
+![Congelador](https://user-images.githubusercontent.com/112666559/188299456-39d067bc-d85a-4a56-8646-7d280d751257.jpg)
+![horno](https://user-images.githubusercontent.com/112666559/188299462-86b8fc6a-1d4d-4686-9689-eec260ee2239.jpg)
+![lavadora](https://user-images.githubusercontent.com/112666559/188299469-f3d4aec9-41ee-4de7-b601-b827f6c7584a.jpg)
+![Plancha](https://user-images.githubusercontent.com/112666559/188299473-71b72769-aeac-4532-b3ea-477c307e7c94.jpg)
+![refrigerador](https://user-images.githubusercontent.com/112666559/188299481-c6ae845c-7579-417c-8a3c-b0a3778d7132.jpg)
+![Vitrina](https://user-images.githubusercontent.com/112666559/188299486-4a85eebe-b6ca-48d9-bdc8-38a14b623d5f.jpg)
